@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 0 | 0 | 7 |
+| 8 | 0 | 0 | 8 |
 <!-- stats:end -->
 
 ## Problems
@@ -20,4 +20,5 @@ My solutions to LeetCode problems.
 | 0108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | Array, Divide and Conquer, Tree, Binary Search Tree, Binary Tree | [Java](Easy/0108-convert-sorted-array-to-binary-search-tree/solution.java) |
 | 0168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | Math, String | [Python3](Easy/0168-excel-sheet-column-title/solution.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | Array, Math, Sliding Window, Enumeration, Number Theory | [Python3](Easy/3411-maximum-subarray-with-equal-products/solution.py) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [Python3](Easy/3884-first-matching-character-from-both-ends/solution.py) |
 <!-- problems:end -->
