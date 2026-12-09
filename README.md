@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 13 | 0 | 0 | 13 |
+| 14 | 0 | 0 | 14 |
 <!-- stats:end -->
 
 ## Problems
@@ -23,6 +23,7 @@ My solutions to LeetCode problems.
 | 0111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | [Python3](Easy/0111-minimum-depth-of-binary-tree/solution.py) |
 | 0112 | [Path Sum](https://leetcode.com/problems/path-sum/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | [Python3](Easy/0112-path-sum/solution.py) |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | [Python3](Easy/0118-pascals-triangle/solution.py) |
+| 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [Python3](Easy/0119-pascals-triangle-ii/solution.py) |
 | 0168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | Math, String | [Python3](Easy/0168-excel-sheet-column-title/solution.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | Array, Math, Sliding Window, Enumeration, Number Theory | [Python3](Easy/3411-maximum-subarray-with-equal-products/solution.py) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [Python3](Easy/3884-first-matching-character-from-both-ends/solution.py) |
